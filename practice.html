@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub User Search</title>
+
+    <style>
+        body {
+            background-color: #121212;
+            color: white;
+            font-family: Arial, sans-serif;
+            padding: 24px;
+        }
+
+        .card {
+            display: none;
+            max-width: 320px;
+            margin-top: 20px;
+            padding: 20px;
+            border-radius: 12px;
+            background-color: #242424;
+            text-align: center;
+        }
+
+        .card img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+        }
+
+        .card a {
+            color: #58a6ff;
+        }
+
+        input{
+            padding: 8px;
+            width: 250px;
+            border: none;
+            border-radius: 5px;
+        }
+
+        button{
+            padding: 5px;
+            width: 80px;
+            border: none;
+            border-radius: 5px;
+            height: 30px;
+        }
+    </style>
+</head>
+<body>
+    <input id="username" type="text" placeholder="GitHub username">
+    <button id="Search">Search</button>
+
+    <div id="card" class="card"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
